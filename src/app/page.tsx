@@ -2,6 +2,7 @@ import Image from "next/image";
 import { QueryExample } from "@/components/query-example";
 import { ZustandExample } from "@/components/zustand-example";
 import { ShadcnExample } from "@/components/shadcn-example";
+import { FormExample } from "@/components/form-example";
 
 export default function Home() {
   return (
@@ -20,7 +21,7 @@ export default function Home() {
             Next.js Starter Template
           </h1>
           <p className="mt-4 text-lg text-zinc-600 dark:text-zinc-400">
-            React Query + Zustand Examples
+            React Query + Zustand + React Hook Form Examples
           </p>
         </div>
 
@@ -31,6 +32,10 @@ export default function Home() {
 
         <div className="mt-8">
           <ShadcnExample />
+        </div>
+
+        <div className="mt-8">
+          <FormExample />
         </div>
       </main>
     </div>
