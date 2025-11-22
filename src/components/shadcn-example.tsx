@@ -42,7 +42,7 @@ export function ShadcnExample() {
     <Card>
       <CardHeader>
         <div className="flex items-center gap-2">
-          <Sparkles className="h-5 w-5 text-primary" />
+          <Sparkles className="text-primary h-5 w-5" />
           <CardTitle>Shadcn UI Components</CardTitle>
         </div>
         <CardDescription>
@@ -95,7 +95,8 @@ export function ShadcnExample() {
               <DialogHeader>
                 <DialogTitle>Edit Profile</DialogTitle>
                 <DialogDescription>
-                  Make changes to your profile here. Click save when you're done.
+                  Make changes to your profile here. Click save when you&apos;re
+                  done.
                 </DialogDescription>
               </DialogHeader>
               <div className="grid gap-4 py-4">
@@ -109,17 +110,20 @@ export function ShadcnExample() {
                   <label htmlFor="email" className="text-sm font-medium">
                     Email
                   </label>
-                  <Input id="email" type="email" placeholder="john@example.com" />
+                  <Input
+                    id="email"
+                    type="email"
+                    placeholder="john@example.com"
+                  />
                 </div>
               </div>
               <DialogFooter>
-                <Button
-                  variant="outline"
-                  onClick={() => setDialogOpen(false)}
-                >
+                <Button variant="outline" onClick={() => setDialogOpen(false)}>
                   Cancel
                 </Button>
-                <Button onClick={() => setDialogOpen(false)}>Save changes</Button>
+                <Button onClick={() => setDialogOpen(false)}>
+                  Save changes
+                </Button>
               </DialogFooter>
             </DialogContent>
           </Dialog>
@@ -129,10 +133,7 @@ export function ShadcnExample() {
         <div className="space-y-2">
           <h3 className="text-sm font-semibold">Toast Notifications</h3>
           <div className="flex flex-wrap gap-2">
-            <Button
-              variant="outline"
-              onClick={() => handleToast("default")}
-            >
+            <Button variant="outline" onClick={() => handleToast("default")}>
               <Bell className="mr-2 h-4 w-4" />
               Show Success Toast
             </Button>
@@ -146,7 +147,7 @@ export function ShadcnExample() {
         </div>
       </CardContent>
       <CardFooter className="flex justify-between">
-        <p className="text-sm text-muted-foreground">
+        <p className="text-muted-foreground text-sm">
           All components are fully customizable
         </p>
         <Button variant="outline" size="sm">
@@ -156,4 +157,3 @@ export function ShadcnExample() {
     </Card>
   );
 }
-

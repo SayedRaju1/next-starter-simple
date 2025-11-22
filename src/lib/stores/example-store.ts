@@ -1,4 +1,4 @@
-import { create } from 'zustand';
+import { create } from "zustand";
 
 interface ExampleState {
   count: number;
@@ -11,10 +11,9 @@ interface ExampleState {
 
 export const useExampleStore = create<ExampleState>((set) => ({
   count: 0,
-  name: '',
+  name: "",
   increment: () => set((state) => ({ count: state.count + 1 })),
   decrement: () => set((state) => ({ count: state.count - 1 })),
   setName: (name: string) => set({ name }),
-  reset: () => set({ count: 0, name: '' }),
+  reset: () => set({ count: 0, name: "" }),
 }));
-

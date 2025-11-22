@@ -73,7 +73,7 @@ export function FormExample() {
     <Card>
       <CardHeader>
         <div className="flex items-center gap-2">
-          <FileText className="h-5 w-5 text-primary" />
+          <FileText className="text-primary h-5 w-5" />
           <CardTitle>React Hook Form + Zod</CardTitle>
         </div>
         <CardDescription>
@@ -96,7 +96,7 @@ export function FormExample() {
               className={errors.name ? "border-destructive" : ""}
             />
             {errors.name && (
-              <p className="text-sm text-destructive">{errors.name.message}</p>
+              <p className="text-destructive text-sm">{errors.name.message}</p>
             )}
           </div>
 
@@ -113,7 +113,7 @@ export function FormExample() {
               className={errors.email ? "border-destructive" : ""}
             />
             {errors.email && (
-              <p className="text-sm text-destructive">{errors.email.message}</p>
+              <p className="text-destructive text-sm">{errors.email.message}</p>
             )}
           </div>
 
@@ -130,7 +130,7 @@ export function FormExample() {
               className={errors.password ? "border-destructive" : ""}
             />
             {errors.password && (
-              <p className="text-sm text-destructive">
+              <p className="text-destructive text-sm">
                 {errors.password.message}
               </p>
             )}
@@ -149,7 +149,7 @@ export function FormExample() {
               className={errors.confirmPassword ? "border-destructive" : ""}
             />
             {errors.confirmPassword && (
-              <p className="text-sm text-destructive">
+              <p className="text-destructive text-sm">
                 {errors.confirmPassword.message}
               </p>
             )}
@@ -168,7 +168,7 @@ export function FormExample() {
         </form>
       </CardContent>
       <CardFooter className="flex justify-between">
-        <p className="text-sm text-muted-foreground">
+        <p className="text-muted-foreground text-sm">
           All fields are validated with Zod
         </p>
         <Button

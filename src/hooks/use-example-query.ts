@@ -1,5 +1,5 @@
-import { useQuery } from '@tanstack/react-query';
-import { axiosInstance } from '@/lib/axios/instance';
+import { useQuery } from "@tanstack/react-query";
+import { axiosInstance } from "@/lib/axios/instance";
 
 interface ExampleData {
   id: number;
@@ -8,14 +8,13 @@ interface ExampleData {
 
 async function fetchExampleData(): Promise<ExampleData> {
   // Replace with your actual API endpoint
-  const response = await axiosInstance.get<ExampleData>('/data');
+  const response = await axiosInstance.get<ExampleData>("/data");
   return response.data;
 }
 
 export function useExampleQuery() {
   return useQuery({
-    queryKey: ['example'],
+    queryKey: ["example"],
     queryFn: fetchExampleData,
   });
 }
-

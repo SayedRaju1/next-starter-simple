@@ -1,6 +1,6 @@
-'use client';
+"use client";
 
-import { useExampleStore } from '@/lib/stores';
+import { useExampleStore } from "@/lib/stores";
 
 export function ZustandExample() {
   const { count, name, increment, decrement, setName, reset } =
@@ -19,11 +19,9 @@ export function ZustandExample() {
           </p>
         </div>
         <div>
-          <p className="mb-2 text-sm text-zinc-600 dark:text-zinc-400">
-            Name:
-          </p>
+          <p className="mb-2 text-sm text-zinc-600 dark:text-zinc-400">Name:</p>
           <p className="text-lg font-medium text-zinc-900 dark:text-zinc-50">
-            {name || 'Not set'}
+            {name || "Not set"}
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
@@ -52,11 +50,10 @@ export function ZustandExample() {
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Enter your name"
-            className="w-full rounded-lg border border-zinc-300 bg-white px-4 py-2 text-sm text-zinc-900 placeholder:text-zinc-400 focus:border-zinc-500 focus:outline-none focus:ring-2 focus:ring-zinc-500 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-50 dark:placeholder:text-zinc-500 dark:focus:border-zinc-500"
+            className="w-full rounded-lg border border-zinc-300 bg-white px-4 py-2 text-sm text-zinc-900 placeholder:text-zinc-400 focus:border-zinc-500 focus:ring-2 focus:ring-zinc-500 focus:outline-none dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-50 dark:placeholder:text-zinc-500 dark:focus:border-zinc-500"
           />
         </div>
       </div>
     </div>
   );
 }
-
