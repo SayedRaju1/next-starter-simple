@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { QueryExample } from "@/components/query-example";
 import { ZustandExample } from "@/components/zustand-example";
+import { ShadcnExample } from "@/components/shadcn-example";
 
 export default function Home() {
   return (
@@ -26,6 +27,10 @@ export default function Home() {
         <div className="grid gap-8 md:grid-cols-2">
           <ZustandExample />
           <QueryExample />
+        </div>
+
+        <div className="mt-8">
+          <ShadcnExample />
         </div>
       </main>
     </div>
